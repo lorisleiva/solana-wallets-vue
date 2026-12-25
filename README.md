@@ -180,7 +180,7 @@ The table below shows all the properties and methods you can get from `useWallet
 | `select(walletName)`  | `void`                   | Select a given wallet.                                                                  |
 | `connect()`           | `Promise<void>`          | Connects the selected wallet.                                                           |
 | `disconnect()`        | `Promise<void>`          | Disconnect the selected wallet.                                                         |
-| `sendTransaction`     | Function                 | Send a transation whilst adding the connected wallet as a signer.                       |
+| `sendTransaction`     | Function                 | Send a transaction whilst adding the connected wallet as a signer.                       |
 | `signTransaction`     | Function or undefined    | Signs the given transaction. Undefined if not supported by the selected wallet.         |
 | `signAllTransactions` | Function or undefined    | Signs all given transactions. Undefined if not supported by the selected wallet.        |
 | `signMessage`         | Function or undefined    | Signs the given message. Undefined if not supported by the selected wallet.             |
